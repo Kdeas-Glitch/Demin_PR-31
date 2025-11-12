@@ -1,0 +1,16 @@
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\Demin_PR-31_zd_5.exe
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\Demin_PR-31_zd_5.deps.json
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\Demin_PR-31_zd_5.runtimeconfig.json
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\Demin_PR-31_zd_5.runtimeconfig.dev.json
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\Demin_PR-31_zd_5.dll
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\ref\Demin_PR-31_zd_5.dll
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\bin\Debug\net5.0\Demin_PR-31_zd_5.pdb
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.csproj.AssemblyReference.cache
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.AssemblyInfoInputs.cache
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.AssemblyInfo.cs
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.csproj.CoreCompileInputs.cache
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.dll
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\ref\Demin_PR-31_zd_5.dll
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.pdb
+C:\Users\305-6\Desktop\Дёмин ПР-31\Demin_PR-31_zd_5\obj\Debug\net5.0\Demin_PR-31_zd_5.genruntimeconfig.cache
